@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { 
   ArrowUpRight, Bot, Database, 
-  ArrowRight, Zap, Code, ExternalLink, Clock
+  ArrowRight, Zap, Code, ExternalLink, Clock, Dna, Network, FileCheck
 } from 'lucide-react';
 import { FaGithub } from 'react-icons/fa';
 import TiltCard3D from './ui/TiltCard3D';
@@ -175,7 +175,7 @@ const Projects = () => {
             </TiltCard3D>
           </div>
 
-          {/* PROJECT 02: MedRAG */}
+          {/* PROJECT 02: GeneDxplorer */}
           <div className="project-card-interactive group" data-cursor="view">
             <TiltCard3D maxTilt={7} scale={1.01} depth={32} className="w-full rounded-card">
               <div className="p-6 sm:p-9 lg:p-11 rounded-card border border-indigo-200/50 bg-white/75 backdrop-blur-xl shadow-glass transition-all duration-300 group-hover:shadow-glass-hover group-hover:border-indigo-300">
@@ -188,21 +188,21 @@ const Projects = () => {
                         <span className="font-mono text-xs font-bold px-3 py-1 rounded-full bg-cyan-100 text-lab-accentCyan border border-cyan-200/70">
                           PROJECT // 02
                         </span>
-                        <span className="font-mono text-xs text-amber-700 flex items-center gap-1.5 font-bold bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
-                          <Clock size={12} className="animate-spin text-amber-600" />
-                          Under Deployment
+                        <span className="font-mono text-xs text-emerald-700 flex items-center gap-1.5 font-bold bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+                          <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                          Live & Deployed
                         </span>
                       </div>
 
                       <h3 className="font-display font-extrabold text-3xl sm:text-4xl text-lab-ink tracking-tight">
-                        MedRAG
+                        {FEATURED_PROJECTS[1].title}
                       </h3>
                       <p className="font-mono text-xs sm:text-sm text-lab-accentIndigo tracking-wider mt-1 uppercase font-bold">
-                        RETRIEVAL-AUGMENTED MEDICAL AI ASSISTANT
+                        {FEATURED_PROJECTS[1].subtitle}
                       </p>
 
                       <p className="mt-4 text-sm sm:text-base font-normal leading-relaxed text-lab-muted">
-                        An AI-powered medical assistant using Retrieval-Augmented Generation (RAG) to provide grounded, context-aware responses through high-dimensional semantic document retrieval.
+                        {FEATURED_PROJECTS[1].summary}
                       </p>
 
                       {/* Tech Stack Chips Lifted on translateZ */}
@@ -233,49 +233,63 @@ const Projects = () => {
 
                     {/* Actions */}
                     <div className="mt-8 pt-6 border-t border-indigo-100 flex flex-wrap items-center gap-3">
-                      <div className="px-4 py-2.5 rounded-btn font-mono text-xs font-bold border border-amber-200 bg-amber-50 text-amber-800 flex items-center gap-2">
-                        <Clock size={14} />
-                        <span>REPOSITORY COMING SOON</span>
-                      </div>
+                      <a
+                        href={FEATURED_PROJECTS[1].liveDemo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-5 py-2.5 rounded-btn font-mono text-xs font-bold text-white bg-gradient-to-r from-lab-accentViolet via-lab-accentIndigo to-lab-accentCyan shadow-btn-glow flex items-center gap-2 hover:scale-[1.03] transition-all"
+                      >
+                        <span>LIVE DEMO</span>
+                        <ArrowUpRight size={14} />
+                      </a>
+                      <a
+                        href={FEATURED_PROJECTS[1].github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-4 py-2.5 rounded-btn font-mono text-xs font-bold border border-indigo-200/70 bg-white text-lab-ink hover:border-indigo-400 hover:bg-indigo-50/50 flex items-center gap-2 transition-all shadow-sm"
+                      >
+                        <FaGithub size={14} />
+                        <span>CODE</span>
+                      </a>
                       <button
-                        onClick={() => navigate('/projects/medrag')}
+                        onClick={() => navigate('/projects/genedxplorer')}
                         className="px-4 py-2.5 rounded-btn font-mono text-xs font-bold text-lab-accentIndigo hover:bg-indigo-50 border border-transparent hover:border-indigo-200 transition-all flex items-center gap-1.5 ml-auto cursor-pointer"
                       >
-                        <span>ARCHITECTURE STUDY</span>
+                        <span>CASE STUDY</span>
                         <ArrowRight size={13} />
                       </button>
                     </div>
                   </div>
 
-                  {/* Right Column: RAG Vector Pipeline Visualization */}
+                  {/* Right Column: GeneDxplorer Bioinformatics Pipeline Visualization */}
                   <div className="lg:col-span-6">
                     <div className="rounded-2xl border border-indigo-200/70 bg-gradient-to-b from-white to-cyan-50/40 p-5 sm:p-6 shadow-elevation-2 overflow-hidden font-mono text-xs">
                       <div className="flex items-center justify-between pb-3 border-b border-indigo-100 mb-4">
                         <div className="flex items-center gap-2">
-                          <Database size={15} className="text-lab-accentIndigo" />
-                          <span className="font-bold text-lab-ink">RAG RETRIEVAL PIPELINE</span>
+                          <Dna size={16} className="text-lab-accentCyan" />
+                          <span className="font-bold text-lab-ink">GENE–DISEASE EVIDENCE PIPELINE</span>
                         </div>
                         <span className="px-2.5 py-0.5 rounded-full bg-cyan-100 text-cyan-800 text-[10px] font-bold border border-cyan-200">
-                          COSINE SIMILARITY
+                          JACCARD & SHA-256
                         </span>
                       </div>
 
                       <div className="space-y-3">
                         <div className="p-3 rounded-xl bg-white border border-indigo-100 shadow-sm flex items-center justify-between">
-                          <span className="text-lab-muted">1. Clinical PDF Corpus</span>
-                          <span className="font-bold text-lab-accentIndigo">PubMed & Guidelines</span>
+                          <span className="text-lab-muted">1. NCBI MedGen & ClinVar Query</span>
+                          <span className="font-bold text-lab-accentIndigo">Disease & Variant IDs</span>
                         </div>
                         <div className="p-3 rounded-xl bg-white border border-indigo-100 shadow-sm flex items-center justify-between">
-                          <span className="text-lab-muted">2. Dense Token Chunking</span>
-                          <span className="font-bold text-lab-accentViolet">Overlap Tokenizer</span>
+                          <span className="text-lab-muted">2. XML Parsing & Deduplication</span>
+                          <span className="font-bold text-lab-accentViolet">Biopython Frequency Engine</span>
                         </div>
                         <div className="p-3 rounded-xl bg-white border border-indigo-100 shadow-sm flex items-center justify-between">
-                          <span className="text-lab-muted">3. Vector Search Index</span>
-                          <span className="font-bold text-lab-accentCyan">Dense Embeddings</span>
+                          <span className="text-lab-muted">3. Statistical Comparison</span>
+                          <span className="font-bold text-lab-accentCyan">Jaccard & Overlap Index</span>
                         </div>
-                        <div className="p-3 rounded-xl bg-gradient-to-r from-purple-50 to-indigo-50 border border-indigo-200 shadow-sm flex items-center justify-between">
-                          <span className="text-lab-ink font-semibold">4. Grounded Synthesis</span>
-                          <span className="font-bold text-emerald-600">Zero Hallucinations</span>
+                        <div className="p-3 rounded-xl bg-gradient-to-r from-cyan-50 to-emerald-50 border border-cyan-200 shadow-sm flex items-center justify-between">
+                          <span className="text-lab-ink font-semibold">4. Network Graph & ZIP Export</span>
+                          <span className="font-bold text-emerald-600">SHA-256 Verified Bundles</span>
                         </div>
                       </div>
                     </div>

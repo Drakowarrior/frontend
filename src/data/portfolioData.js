@@ -2,11 +2,11 @@ import { SITE_CONFIG } from '../config/siteConfig';
 
 export const PERSONAL_INFO = {
   name: "Karan Garg",
-  title: "AI Engineer & Full-Stack Developer",
-  eyebrow: "AI ENGINEER • FULL-STACK DEVELOPER",
+  title: "Applied AI / Machine Learning Engineer",
+  eyebrow: "APPLIED AI • MACHINE LEARNING ENGINEER",
   tagline: "BUILDING INTELLIGENT SYSTEMS FOR THE REAL WORLD.",
-  bio: "I build intelligent applications, AI-powered systems, and modern digital experiences using machine learning, LLMs, full-stack engineering, and thoughtful product design.",
-  objective: "AI Engineer and Full-Stack Developer with expertise in Python, React.js, LLMs, and Machine Learning, REST APIs, building scalable AI applications, intelligent chatbots, and modern web platforms.",
+  bio: "Applied AI and Machine Learning enthusiast with hands-on experience building AI-powered applications, deep learning models, and Bioinformatics research tools.",
+  objective: "Applied AI and Machine Learning enthusiast with hands-on experience building AI-powered applications, deep learning models, and Bioinformatics research tools. Skilled in Python, PyTorch, NLP, Generative AI, and developing intelligent systems that transform complex data into actionable insights. Interested in building practical, scalable, and reliable AI solutions.",
   email: SITE_CONFIG.email,
   phone: SITE_CONFIG.phone,
   github: SITE_CONFIG.githubUrl,
@@ -14,10 +14,10 @@ export const PERSONAL_INFO = {
   resumeUrl: SITE_CONFIG.resumeUrl,
   location: SITE_CONFIG.location,
   roles: [
-    "AI Engineer",
-    "Full-Stack Developer",
-    "LLM Builder",
-    "AI Application Developer"
+    "Applied AI Engineer",
+    "Machine Learning Engineer",
+    "Bioinformatics Developer",
+    "Full-Stack AI Builder"
   ]
 };
 
@@ -29,15 +29,15 @@ export const IDENTITY_STATEMENT = {
     "and products that solve problems."
   ],
   quoteAuthor: "Karan Garg",
-  quoteRole: "AI Engineer & Full-Stack Developer"
+  quoteRole: "Applied AI / Machine Learning Engineer"
 };
 
 export const CURRENT_FOCUS = [
   { label: "AI-Powered Applications", tag: "LLM Orchestration" },
-  { label: "LLM Systems", tag: "Generative AI" },
-  { label: "RAG Pipelines", tag: "Semantic Search" },
-  { label: "Intelligent Chatbots", tag: "Enterprise Conversational AI" },
-  { label: "Full-Stack AI Platforms", tag: "FastAPI + React + Vector DB" }
+  { label: "Bioinformatics Research Tools", tag: "NCBI & ClinVar" },
+  { label: "Deep Learning & NLP", tag: "PyTorch & Transformers" },
+  { label: "RAG & Vector Search", tag: "Semantic Retrieval" },
+  { label: "Full-Stack AI Platforms", tag: "FastAPI + React" }
 ];
 
 export const FEATURED_PROJECTS = [
@@ -46,73 +46,187 @@ export const FEATURED_PROJECTS = [
     slug: "sarva-ai",
     number: "01",
     title: "SARVA AI",
-    subtitle: "FULL-STACK ENTERPRISE AI ASSISTANT",
+    subtitle: "FULL-STACK AI ASSISTANT",
     category: "Full-Stack AI Platform",
     featured: true,
-    stack: ["React.js", "FastAPI", "Python", "MongoDB Atlas", "JWT", "REST APIs", "Vercel", "Render"],
-    summary: "A full-stack AI assistant engineered for intelligent conversations, secure authentication, session management, and scalable backend services.",
-    description: "SARVA AI is an enterprise-grade conversational AI assistant designed for seamless multi-turn reasoning, secure credential storage, and low-latency interaction. Built with a responsive React.js frontend and a high-performance asynchronous FastAPI backend, it provides persistent chat histories in MongoDB Atlas, JWT token verification, and isolated session context.",
-    problem: "Enterprise teams and users require intelligent AI assistance that preserves multi-session context securely, prevents token collision, handles file payloads safely, and delivers sub-200ms response latencies without vendor lock-in.",
-    solution: "Engineered an asynchronous FastAPI REST backend integrated with JWT authorization guards, MongoDB Atlas document clustering for fast thread retrieval, and a streaming React frontend with real-time feedback loops.",
-    highlights: [
-      "JWT-based secure authentication & authorization pipeline",
-      "Dynamic chat history & multi-session context isolation",
-      "High-throughput FastAPI asynchronous REST endpoints",
-      "MongoDB Atlas document storage for scalable indexing",
-      "Secure file upload and multimodal interaction support",
-      "Responsive React interface with real-time streaming UX",
-      "Production cloud deployment on Vercel (Client) & Render (API)"
+    stack: ["Python", "FastAPI", "React.js", "Groq API", "MongoDB Atlas", "JWT", "REST APIs", "Vercel", "Render"],
+    summary: "Developed and deployed a full-stack AI assistant integrating Groq-hosted large language models through FastAPI endpoints to process user prompts and return AI-generated responses to a React-based chat interface.",
+    description: "SARVA AI is a full-stack AI assistant designed to integrate Groq-hosted large language models via FastAPI endpoints for high-throughput prompt processing and real-time responses. It features configurable backend model parameters and output-token constraints, multi-session context management backed by MongoDB Atlas, cryptographic JWT authorization, and an end-to-end cloud deployment across Vercel and Render.",
+    problem: "Modern AI applications require low-latency inference, dynamic backend-managed token limits, and secure, isolated multi-session conversation histories without risking data collisions or uncontrolled API costs.",
+    solution: "Architected an asynchronous FastAPI backend integrated with Groq LLM inference, JWT authorization guards, MongoDB Atlas persistent session clustering, and a responsive React.js chat interface deployed across Vercel and Render.",
+    metrics: [
+      { label: "Inference Engine", value: "Groq LPU", desc: "Ultra-fast Large Language Model response generation with sub-second token delivery" },
+      { label: "Token Governance", value: "Dynamic", desc: "Backend-managed context limits and adjustable token constraints" },
+      { label: "Data Persistence", value: "MongoDB Atlas", desc: "Multi-session conversation history and thread isolation" },
+      { label: "Security Pipeline", value: "JWT Auth", desc: "Cryptographic token verification and protected REST endpoints" }
     ],
+    highlights: [
+      "Groq-hosted large language models integrated through asynchronous FastAPI endpoints to process user prompts",
+      "Backend-managed LLM configuration and output-token limits for customizable model constraints",
+      "Chat and session-management workflows with MongoDB Atlas for persistent multi-conversation history",
+      "JWT-based cryptographic authentication & session isolation pipeline",
+      "Integrated frontend, backend, AI-provider, and database services across React/Vite and FastAPI",
+      "Production deployment on Vercel (Client) and Render (Backend API)"
+    ],
+    featureModules: [
+      {
+        title: "Groq LLM High-Speed Inference",
+        category: "AI Reasoning",
+        desc: "Integrated Groq-hosted large language models through FastAPI endpoints to deliver real-time, low-latency conversational intelligence to the React chat interface."
+      },
+      {
+        title: "Backend Model & Token Configuration",
+        category: "Parameter Governance",
+        desc: "Backend-managed LLM settings and output-token constraints, allowing dynamic adjustment according to application requirements and API rate limits."
+      },
+      {
+        title: "Persistent Session & Chat Management",
+        category: "Data Persistence",
+        desc: "Multi-session conversation workflows backed by MongoDB Atlas, enabling users to maintain separate threads, retrieve chat history, and persist state."
+      },
+      {
+        title: "Cryptographic JWT Security",
+        category: "Identity & Access",
+        desc: "Token-based user authentication and route protection ensuring strict session isolation and confidential chat persistence."
+      },
+      {
+        title: "Multi-Provider Architecture",
+        category: "Full-Stack Orchestration",
+        desc: "Seamless full-stack orchestration coordinating React/Vite client, FastAPI backend, Groq AI inference, and MongoDB Atlas database."
+      },
+      {
+        title: "Production Multi-Cloud Deployment",
+        category: "DevOps & Cloud",
+        desc: "Continuous integration and delivery with edge distribution on Vercel for the frontend and Render for the asynchronous FastAPI web service."
+      }
+    ],
+    techBreakdown: {
+      frontend: ["React 18", "Tailwind CSS", "Vite", "Framer Motion", "Lucide React", "Axios"],
+      backend: ["FastAPI (Python 3.11)", "Uvicorn ASGI", "Groq API SDK", "PyJWT Security", "Motor (Async MongoDB Driver)"],
+      infrastructure: ["Vercel (Frontend Client Hosting)", "Render (Backend Web Service)", "MongoDB Atlas (Cloud NoSQL)", "JWT Auth Pipeline", "CORS Guard"]
+    },
     architecture: [
-      { step: "User Client", title: "USER", desc: "User inputs prompt or uploads document payload", tech: "Web/Mobile Client" },
-      { step: "React Frontend", title: "REACT FRONTEND", desc: "Dynamic UI, JWT state management, stream listener", tech: "React 18 + Tailwind" },
-      { step: "REST API Gateway", title: "REST API", desc: "CORS filtering, rate-limiting, and payload validation", tech: "HTTP/2 REST" },
-      { step: "FastAPI Backend", title: "FASTAPI", desc: "Asynchronous router, prompt orchestration & session control", tech: "Python 3.11" },
+      { step: "User Client", title: "USER INTERFACE", desc: "Interactive prompt submission and real-time streaming feedback", tech: "React.js + Vite" },
+      { step: "React Frontend", title: "REACT CLIENT", desc: "Dynamic UI, JWT state management, session switcher", tech: "React 18 + Tailwind" },
+      { step: "REST API Gateway", title: "REST API", desc: "CORS handling, request rate-limiting, and payload validation", tech: "HTTP/2 REST" },
+      { step: "FastAPI Backend", title: "FASTAPI", desc: "Asynchronous router, token limits, and prompt orchestration", tech: "Python 3.11" },
       { step: "JWT Auth Guard", title: "JWT AUTH", desc: "Cryptographic token verification & user session isolation", tech: "PyJWT Security" },
-      { step: "AI Inference Service", title: "AI SERVICE", desc: "Intelligent language model reasoning & token generation", tech: "LLM Orchestrator" },
+      { step: "AI Inference Service", title: "GROQ API", desc: "Groq LPU-accelerated LLM reasoning and response generation", tech: "Groq Cloud LLM" },
       { step: "MongoDB Atlas", title: "MONGODB ATLAS", desc: "Persistent document indexing for user histories & chat logs", tech: "Cloud NoSQL" },
       { step: "Cloud Deployment", title: "DEPLOYMENT", desc: "Continuous delivery with edge distribution & SSL", tech: "Vercel + Render" }
     ],
     github: SITE_CONFIG.sarvaGithubUrl,
     liveDemo: SITE_CONFIG.sarvaLiveUrl,
     status: "Live & Deployed",
-    badge: "Production SaaS"
+    badge: "Production AI Platform"
   },
   {
-    id: "medrag",
-    slug: "medrag",
+    id: "genedxplorer",
+    slug: "genedxplorer",
     number: "02",
-    title: "MedRAG",
-    subtitle: "RETRIEVAL-AUGMENTED MEDICAL AI ASSISTANT",
-    category: "Medical AI & NLP",
+    title: "GeneDxplorer",
+    subtitle: "INTERACTIVE DISEASE–GENE EVIDENCE EXPLORER",
+    category: "Genomics & Clinical Genetics Platform",
     featured: true,
-    stack: ["Python", "RAG", "NLP", "LLM", "Vector Retrieval", "Embeddings"],
-    summary: "An AI-powered medical assistant using Retrieval-Augmented Generation to provide context-aware responses through semantic document retrieval.",
-    description: "MedRAG combines clinical biomedical taxonomy with high-dimensional vector search to ground Generative AI reasoning in authoritative medical literature. By semantically indexing clinical records and scientific research, MedRAG retrieves verified context before generating responses, drastically reducing hallucinations.",
-    problem: "Standard LLMs hallucinate medical facts and lack domain-specific grounding when answering sensitive clinical questions without access to authoritative, up-to-date biomedical papers.",
-    solution: "Designed an end-to-end RAG architecture that chunks medical literature, transforms text into dense vector embeddings, performs cosine-similarity lookups against vector indexes, and synthesizes evidence-backed responses.",
+    stack: [
+      "Python", "FastAPI", "React 18", "Vite 5", "Biopython", "D3.js 7", 
+      "Recharts 2", "NCBI MedGen", "ClinVar", "Pandas", "Pydantic", 
+      "REST APIs", "Render", "Vercel"
+    ],
+    summary: "A full-stack genomic research platform querying NCBI MedGen and ClinVar via Entrez E-utilities for real-time disease-gene relationships, clinical variant classifications, Jaccard similarity comparisons, and interactive D3 force-directed knowledge graphs.",
+    description: "GeneDxplorer is a full-stack genomic research and clinical genetics exploration application. It queries the National Center for Biotechnology Information (NCBI) MedGen and ClinVar databases via Entrez E-utilities to retrieve real-time disease-gene relationships, genetic variation classifications, functional consequence annotations, and publication provenance without relying on mock data or unverified claims. Built with a FastAPI scientific service backend and a modern React 18 + Vite frontend, GeneDxplorer translates complex genomic query workflows into an intuitive visual platform for geneticists, bioinformaticians, and medical researchers.",
+    problem: "Researchers and geneticists face fragmented biomedical databases, inconsistent XML and JSON schemas, unverified mock datasets, redundant gene entries, lack of standardized cross-disease comparison metrics, and missing provenance tracking when exploring disease-gene correlations.",
+    solution: "Engineered a decoupled scientific architecture combining an asynchronous FastAPI service with a high-performance React 18 + Vite frontend. Integrates direct Entrez E-utilities query ingestion, in-memory TTL caching with polite request throttling, clinical variant frequency prioritization (Pathogenic, Likely Pathogenic, VUS, Benign), Jaccard similarity indices across 2 to 5 diseases, dynamic D3 force-directed knowledge graphs, and a comprehensive provenance suite computing cryptographic SHA-256 run checksums alongside BibTeX/RIS citation exports.",
+    metrics: [
+      { label: "NCBI Live Retrieval", value: "Real-Time", desc: "Live Entrez E-utilities query execution for MedGen & ClinVar records" },
+      { label: "Comparative Scope", value: "2 to 5", suffix: " Conditions", desc: "Multi-disease Jaccard similarity indices and shared gene breakdowns" },
+      { label: "Knowledge Graph", value: "D3 Force-Directed", desc: "Dynamic disease-to-gene associations and phenotypic link mapping" },
+      { label: "Quality Assurance", value: "57 Tests", desc: "Deterministic Pytest unit & live integration test coverage" }
+    ],
     highlights: [
-      "End-to-end Retrieval-Augmented Generation (RAG) architecture",
-      "Semantic biomedical document indexing & dense chunking",
-      "Vector-based similarity retrieval for low-latency context lookups",
-      "Grounded prompt synthesis for high-fidelity clinical responses",
-      "Domain-specific NLP preprocessing pipeline for clinical taxonomy",
-      "Engineered for context-aware medical QA assistance"
+      "Live NCBI MedGen & ClinVar Retrieval: Real-time query of condition records, associated gene symbols, Concept UIDs, and clinical variant classifications without mock data",
+      "Disease Exploration & Gene Prioritization: Candidate gene profiles detailing clinical significance (Pathogenic, Likely Pathogenic, VUS, Benign) and functional variant types (missense, nonsense, frameshift, splice site)",
+      "Interactive Multi-Disease Comparison: Cross-condition genetic comparison across 2 to 5 diseases with shared/unique gene breakdowns and Jaccard similarity indices J(A,B) = |A ∩ B| / |A ∪ B|",
+      "Dynamic Force-Directed Knowledge Graph: Interactive D3.js 7 network graph mapping disease-to-gene links with node dragging, zoom/pan navigation, and degree-filtered viewing",
+      "Provenance & Reproducibility Suite: Exact NCBI query parameter tracking, PubMed UID extraction, BibTeX/RIS citation exports, and run checksum computation",
+      "Workspace & Cohort Hub: Persistent analysis sessions in browser localStorage, pinned disease cohorts, and one-click CSV/JSON summary dataset exports",
+      "Built-in Engineering Resilience: In-memory TTL caching layer (24h default), polite NCBI rate limiting (up to 10 req/s), exponential backoff retries, and sanitized error boundaries",
+      "Decoupled Production Deployment: High-throughput FastAPI ASGI backend on Render paired with an optimized React 18 + Vite SPA deployed on Vercel"
     ],
+    featureModules: [
+      {
+        title: "Live NCBI MedGen & ClinVar Retrieval",
+        category: "Genomics Ingestion",
+        desc: "Live search and retrieval of condition records, associated gene symbols, MedGen Concept UIDs, and clinical variant classifications directly through NCBI Entrez E-utilities without mock data or unverified claims."
+      },
+      {
+        title: "Disease Exploration & Gene Prioritization",
+        category: "Clinical Analytics",
+        desc: "Comprehensive disease view detailing candidate genes, clinical significance tallies (Pathogenic, Likely Pathogenic, VUS, Benign), and functional variant types (missense, nonsense, frameshift, splice site)."
+      },
+      {
+        title: "Interactive Multi-Disease Comparison",
+        category: "Comparative Genomics",
+        desc: "Compare genetic architectures across 2 to 5 conditions with shared/unique gene breakdowns, comparative metric cards, and mathematical Jaccard similarity indices: J(A,B) = |A ∩ B| / |A ∪ B|."
+      },
+      {
+        title: "Dynamic Knowledge Graph (D3.js 7)",
+        category: "Network Visualization",
+        desc: "Force-directed D3 network graph mapping disease-to-gene associations and shared phenotypic links with interactive node drag, pan/zoom canvas, and degree-filtered viewing."
+      },
+      {
+        title: "Provenance & Reproducibility Suite",
+        category: "Scientific Rigor",
+        desc: "Complete transparency tools with exact NCBI query parameter tracking, PubMed UID extraction, automated BibTeX and RIS citation exports, and SHA-256 run checksum computation."
+      },
+      {
+        title: "Workspace & Cohort Export Hub",
+        category: "Data Management",
+        desc: "Save analysis sessions to browser storage (localStorage), manage pinned disease cohorts, and export CSV/JSON summary datasets for downstream bioinformatics workflows."
+      }
+    ],
+    techBreakdown: {
+      frontend: [
+        "React 18 (Functional components with Hooks)",
+        "Vite 5 with Rollup chunk splitting (vendor-recharts, vendor-d3)",
+        "React Router 6 (Browser history navigation)",
+        "D3.js 7 (Force-directed network graph)",
+        "Recharts 2 (Variant distribution charts)",
+        "Lucide React",
+        "Plus Jakarta Sans & Source Sans 3"
+      ],
+      backend: [
+        "FastAPI 0.115+ (Scientific REST API)",
+        "Uvicorn 0.34+ (ASGI Production Server)",
+        "Biopython 1.84+ (Entrez parsing & biological data structures)",
+        "Pandas 2.2+ (Dataframe aggregations)",
+        "Matplotlib 3.10+ (Plotting & metrics)",
+        "Pydantic 2.10+ & pydantic-settings (Strict data validation)",
+        "Pytest 8+ with pytest-asyncio (57 unit & integration tests)"
+      ],
+      infrastructure: [
+        "Render: Native Python web service for FastAPI backend",
+        "Vercel: Vite SPA hosting with client-side SPA rewrites (vercel.json)",
+        "NCBI Entrez E-utilities (3 to 10 req/s with API key)",
+        "In-Memory TTL Caching (24h default cache life)",
+        "CORS Security Protection & Sanitized Error Handlers"
+      ]
+    },
+    scientificNote: "GeneDxplorer is an exploratory research platform engineered for geneticists, bioinformaticians, and medical researchers. Variant frequencies reflect database curation volume, while Jaccard indices quantify curated gene overlap rather than direct clinical equivalence.",
     architecture: [
-      { step: "Documents", title: "DOCUMENTS", desc: "Biomedical papers, PubMed articles & clinical guidelines", tech: "PDF / Text Corpus" },
-      { step: "Chunking", title: "CHUNKING", desc: "Semantic splitting with overlap to preserve clinical context", tech: "NLP Tokenizer" },
-      { step: "Embeddings", title: "EMBEDDINGS", desc: "Dense vector transformation using domain-tuned embedding models", tech: "Vector Space" },
-      { step: "Vector Retrieval", title: "VECTOR RETRIEVAL", desc: "Low-latency cosine similarity ranking for top-k chunks", tech: "Vector DB / Index" },
-      { step: "Relevant Context", title: "RELEVANT CONTEXT", desc: "Verified medical excerpts injected into reasoning prompt", tech: "Context Formatter" },
-      { step: "LLM Reasoning", title: "LLM", desc: "Grounded inference over factual clinical evidence", tech: "Foundation Model" },
-      { step: "Response", title: "RESPONSE", desc: "Accurate, fact-checked medical answer delivered to practitioner", tech: "Structured Output" }
+      { step: "Query Interface", title: "EXPLORER SPA", desc: "Interactive disease search, multi-condition selection & cohort management", tech: "React 18 + Vite 5" },
+      { step: "API Client", title: "AXIOS GATEWAY", desc: "API abstraction layer managing proxying, base URLs, and error handlers", tech: "Axios / Fetch" },
+      { step: "FastAPI Backend", title: "FASTAPI ASGI", desc: "High-throughput asynchronous REST endpoints with Pydantic validation", tech: "FastAPI 0.115+" },
+      { step: "Cache & Rate Limiting", title: "TTL CACHE & THROTTLE", desc: "In-memory caching layer (24h TTL) with exponential backoff & rate limiting", tech: "MemoryCache + Decorators" },
+      { step: "NCBI Entrez Client", title: "MEDGEN & CLINVAR", desc: "Live E-utilities pipeline retrieving Concept UIDs and clinical variant data", tech: "Biopython Entrez" },
+      { step: "Aggregation Engine", title: "VARIANT & DEDUP ENGINE", desc: "Variant classification (Pathogenic/VUS/Benign) and functional type tallies", tech: "Biopython + Pandas" },
+      { step: "Comparison Engine", title: "JACCARD SIMILARITY", desc: "Cross-disease gene overlap computation: J(A,B) = |A ∩ B| / |A ∪ B|", tech: "Statistical Metrics" },
+      { step: "Visualization & Export", title: "D3 GRAPH & EXPORT", desc: "D3 force-directed network, Recharts, SHA-256 checksums & BibTeX/RIS export", tech: "D3.js + Recharts + SHA-256" }
     ],
-    github: null,
-    githubStatus: "Repository Coming Soon",
-    liveDemo: null,
-    status: "Coming Soon / Under Deployment",
-    badge: "RAG Architecture"
+    github: SITE_CONFIG.genedxplorerGithubUrl,
+    liveDemo: SITE_CONFIG.genedxplorerLiveUrl,
+    status: "Live & Deployed",
+    badge: "Genomics Research Platform"
   }
 ];
 
@@ -206,29 +320,33 @@ export const TECH_CONSTELLATION = [
   { name: "Git", category: "tools", desc: "Version control and collaborative software engineering workflows." },
   { name: "SQL", category: "database", desc: "Relational database querying, normalization, and relational schema management." },
   { name: "RAG", category: "ai", desc: "Retrieval-Augmented Generation linking vector search with generative reasoning." },
-  { name: "Transformers", category: "ai", desc: "Attention-based deep learning architectures powering modern language models." }
+  { name: "Transformers", category: "ai", desc: "Attention-based deep learning architectures powering modern language models." },
+  { name: "Biopython", category: "bioinformatics", desc: "Computational molecular biology, sequence parsing, and genomic analysis." },
+  { name: "NCBI & ClinVar", category: "bioinformatics", desc: "Disease-gene exploration, genetic variation data, and clinical evidence retrieval." },
+  { name: "Groq API", category: "ai", desc: "Ultra-fast LPU inference engine for hosting and serving large language models." },
+  { name: "Google Cloud", category: "cloud", desc: "Cloud computing and hosting infrastructure for production deployments." }
 ];
 
 export const SKILL_CATEGORIES = [
   {
     title: "AI / Machine Learning",
     badge: "Core Focus",
-    skills: ["Machine Learning", "Deep Learning", "Generative AI", "TensorFlow", "PyTorch", "Scikit-learn"]
+    skills: ["Machine Learning", "Deep Learning", "Generative AI", "PyTorch", "TensorFlow", "Keras", "Scikit-learn", "CNNs", "Model Training & Evaluation"]
   },
   {
     title: "NLP & LLM Systems",
     badge: "Intelligent Systems",
-    skills: ["NLP", "Transformers", "LLMs", "Prompt Engineering", "RAG Pipelines", "Groq API", "Hugging Face", "Gemini API", "ChatGPT"]
+    skills: ["Natural Language Processing (NLP)", "Large Language Models (LLMs)", "Transformers", "Prompt Engineering", "Retrieval-Augmented Generation (RAG)", "Semantic Search", "Vector Databases", "Embeddings", "Groq API", "Hugging Face", "Gemini", "ChatGPT"]
   },
   {
     title: "Full-Stack Development",
     badge: "Engineering",
-    skills: ["React.js", "Python", "JavaScript", "FastAPI", "REST APIs", "HTML5", "CSS3", "Java", "C", "SQL"]
+    skills: ["Python", "React.js", "Vite", "JavaScript", "FastAPI", "REST APIs", "API Integration", "Java", "C", "SQL", "HTML5", "CSS3"]
   },
   {
     title: "Computer Vision",
     badge: "Perception",
-    skills: ["OpenCV", "YOLOv8", "CNNs", "Object Detection", "Image Processing"]
+    skills: ["OpenCV", "YOLOv8", "CNNs", "Object Detection", "Image Classification", "Image Processing"]
   },
   {
     title: "Data Science & Databases",
@@ -238,12 +356,12 @@ export const SKILL_CATEGORIES = [
   {
     title: "Software Engineering & Cloud",
     badge: "Infrastructure",
-    skills: ["Authentication (JWT)", "CRUD", "MVC", "API Integration", "Vercel", "Render", "Netlify", "Docker", "Git", "GitHub", "VS Code", "Postman", "Figma"]
+    skills: ["Git", "GitHub", "VS Code", "Docker (Basics)", "Vercel", "Render", "Google Cloud", "Netlify", "Authentication (JWT)", "CRUD", "MVC", "Postman", "Figma"]
   },
   {
     title: "Bioinformatics",
     badge: "Interdisciplinary",
-    skills: ["NCBI", "BLAST", "FASTA", "GenBank", "UniProt", "PDB", "Molecular Docking", "NGS"]
+    skills: ["Biopython", "NCBI", "ClinVar", "NCBI MedGen", "BLAST", "FASTA", "GenBank", "UniProt", "PDB", "Molecular Docking", "NGS"]
   },
   {
     title: "Design & Productivity",
@@ -260,42 +378,41 @@ export const EXPERIENCES = [
     period: "June 2026 – July 2026",
     badge: "Enterprise AI",
     type: "Industry Internship",
-    summary: "Developing and enhancing an AI-powered chatbot as an individual enterprise project.",
+    summary: "Developed an AI-powered chatbot for enterprise use cases.",
     deliverables: [
-      "Developing and enhancing an AI-powered chatbot as an individual enterprise project.",
-      "Implementing intelligent conversation flows, feedback mechanisms, and session management.",
-      "Integrating backend APIs and optimizing chatbot performance, scalability, and user experience.",
-      "Refining UI/UX interface for frictionless corporate workflows and query resolutions."
+      "Developed an AI-powered chatbot for enterprise use cases, implementing conversational flows to support user interactions.",
+      "Implemented session management to maintain conversation continuity and integrated backend APIs with chatbot workflows.",
+      "Refined chatbot usability through UI/UX improvements and interaction-flow updates."
     ],
     stack: ["AI Chatbot", "FastAPI", "Session Management", "API Integration", "UI/UX Optimization"]
   },
   {
     id: "cognifyz",
-    role: "Full Stack Development Intern",
+    role: "Full-Stack Development Intern",
     company: "Cognifyz Technologies",
     period: "April 2026 – May 2026",
     badge: "Full Stack",
     type: "Industry Internship",
-    summary: "Developed a Student Feedback System using the MERN stack technologies.",
+    summary: "Developed a Student Feedback System using the MERN stack.",
     deliverables: [
-      "Developed a complete Student Feedback System using MERN technologies (MongoDB, Express, React, Node.js).",
-      "Implemented REST APIs and structured CRUD operations for seamless feedback management.",
-      "Designed a responsive and accessible user interface for students and administrators."
+      "Developed a Student Feedback System using the MERN stack to streamline feedback management workflows.",
+      "Implemented REST APIs and CRUD operations to support core application functionality.",
+      "Built a responsive React.js interface for user interaction across common screen sizes."
     ],
     stack: ["React.js", "Node.js", "Express", "MongoDB", "REST APIs", "CRUD Operations"]
   },
   {
     id: "devforge",
-    role: "Executive, Corporate Relations & Social Media Joint Head",
-    company: "DevForge Club",
+    role: "Executive, Corporate Relations",
+    company: "DevForge Club, Manipal University Jaipur",
     period: "August 2024 – April 2026",
     badge: "Leadership",
     type: "Technical Club Leadership",
-    summary: "Promoted from Social Media Joint Head to Executive of Corporate Relations based on leadership and contributions.",
+    summary: "Executive, Corporate Relations; previously Social Media Joint Head.",
     deliverables: [
-      "Promoted from Social Media Joint Head to Executive of Corporate Relations based on demonstrated leadership.",
-      "Coordinated technical workshops, networking sessions, and promotional campaigns across university chapters.",
-      "Led digital outreach initiatives, corporate sponsor collaborations, and student developer team coordination."
+      "Coordinated corporate outreach, workshops, networking activities, and social media promotions to support club events, stakeholder communication, and student engagement.",
+      "Previously served as Social Media Joint Head before being promoted to Executive of Corporate Relations.",
+      "Organized student developer hackathons and tech outreach programs across university chapters."
     ],
     stack: ["Leadership", "Corporate Relations", "Workshops", "Tech Outreach", "Team Collaboration"]
   }
@@ -305,7 +422,7 @@ export const TIMELINE_JOURNEY = [
   { year: "2023", milestone: "Started B.Tech", detail: "Computer Science & Bioscience at Manipal University Jaipur." },
   { year: "2024", milestone: "DevForge Leadership", detail: "Appointed Social Media Joint Head, advancing student tech initiatives." },
   { year: "2026", milestone: "Published Springer Research", detail: "Co-authored peer-reviewed Green Cybersecurity paper in Springer Discover Computing." },
-  { year: "2026", milestone: "AI Systems Engineering", detail: "Engineered SARVA AI assistant, MedRAG engine, and IGT enterprise chatbot." },
+  { year: "2026", milestone: "AI & Bioinformatics Systems", detail: "Engineered SARVA AI assistant, GeneDxplorer platform, and IGT enterprise chatbot." },
   { year: "2027", milestone: "Graduation (Expected)", detail: "Completing B.Tech with focus on intelligent software & AI systems." }
 ];
 
@@ -423,7 +540,7 @@ export const ACHIEVEMENTS = [
   },
   {
     title: "Hackathons & Tech Challenges",
-    desc: "Active participant in Smart India Hackathon (SIH) and EY Tech Challenge, building problem-solving prototypes under constraints.",
+    desc: "Active participant in Smart India Hackathon (SIH), EY Tech Challenge, Tata Elxsi Teleport Season 3, and Adobe University Hackathon.",
     tag: "Competitions"
   },
   {

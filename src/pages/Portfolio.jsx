@@ -56,7 +56,7 @@ const Portfolio = () => {
         {/* 3. Live Active Focus Pulse */}
         <CurrentFocus />
 
-        {/* 4. Featured Projects (SARVA AI & MedRAG) */}
+        {/* 4. Featured Projects (SARVA AI & GeneDxplorer) */}
         <Projects />
 
         {/* 5. 3D Stepped Methodology Timeline */}

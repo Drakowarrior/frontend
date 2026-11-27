@@ -1,6 +1,6 @@
 export const SITE_CONFIG = {
   name: "Karan Garg",
-  title: "AI Engineer & Full-Stack Developer",
+  title: "Applied AI / Machine Learning Engineer",
   email: "unisoldier2022@gmail.com",
   phone: "+91 84471 31813",
   location: "Manipal University Jaipur, India",
@@ -22,7 +22,9 @@ export const SITE_CONFIG = {
 
   // Projects
   sarvaLiveUrl: "https://sarva-ai-one.vercel.app/",
-  sarvaGithubUrl: "https://github.com/Drakowarrior/sarva-ai"
+  sarvaGithubUrl: "https://github.com/Drakowarrior/sarva-ai",
+  genedxplorerLiveUrl: "https://genedxplorer.vercel.app/",
+  genedxplorerGithubUrl: "https://github.com/Drakowarrior/GeneDxplorer"
 };
 
 

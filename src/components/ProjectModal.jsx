@@ -58,6 +58,18 @@ const ProjectModal = ({ project, isOpen, onClose }) => {
               {project.subtitle}
             </p>
 
+            {/* Quick Metrics Bar if available */}
+            {project.metrics && (
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 my-6">
+                {project.metrics.map((met, idx) => (
+                  <div key={idx} className="p-3 rounded-xl border border-indigo-100 bg-indigo-50/30">
+                    <span className="text-[10px] font-mono font-bold text-lab-muted uppercase block">{met.label}</span>
+                    <span className="text-sm font-mono font-black text-lab-accentIndigo block mt-0.5">{met.value}</span>
+                  </div>
+                ))}
+              </div>
+            )}
+
             {/* Problem & Solution Grid */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5 my-8">
               <div className="p-5 rounded-2xl border border-indigo-100 bg-indigo-50/40">
